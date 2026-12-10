@@ -1,0 +1,39 @@
+const calculator = document.querySelector('#rental-calculator');
+const control = (id) => calculator.querySelector('#' + id);
+const revenue = control('monthly-revenue');
+const commission = control('commission-rate');
+const studio = control('studio-rent');
+const money = new Intl.NumberFormat('en-US', {
+  style: 'currency', currency: 'USD', maximumFractionDigits: 0,
+});
+const format = (amount) => money.format(amount);
+
+function update() {
+  const monthlyRevenue = Number(revenue.value);
+  const commissionRate = Number(commission.value);
+  const monthlyRent = Number(studio.value);
+  const annualCommission = monthlyRevenue * commissionRate * 12 / 100;
+  const annualRent = monthlyRent * 12;
+  const difference = annualCommission - annualRent;
+
+  control('revenue-value').value = format(monthlyRevenue);
+  control('commission-value').value = commissionRate + '%';
+  revenue.setAttribute('aria-valuetext', format(monthlyRevenue) + ' per month');
+  commission.setAttribute('aria-valuetext', commissionRate + ' percent');
+  control('annual-difference').textContent = format(Math.abs(difference));
+  control('difference-label').textContent = difference > 0
+    ? 'estimated annual savings with flat rent'
+    : difference < 0
+      ? 'more per year with flat rent'
+      : 'annual cost difference';
+  control('annual-commission').textContent = format(annualCommission);
+  control('annual-rent').textContent = format(annualRent);
+  control('break-even').textContent = commissionRate
+    ? 'Break-even revenue is about ' + format(monthlyRent * 100 / commissionRate) + ' per month.'
+    : 'At 0% commission, flat rent adds a fixed cost.';
+}
+
+calculator.addEventListener('input', update);
+calculator.addEventListener('change', update);
+update();
+control('rental-controls').hidden = false;

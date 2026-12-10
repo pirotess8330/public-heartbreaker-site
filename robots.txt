@@ -1,2 +1,7 @@
 User-agent: *
+Allow: /hiring
+Allow: /media/hiring-
+Allow: /_astro/
+Allow: /desktop-layout.css
+Allow: /sitemap.xml
 Disallow: /
