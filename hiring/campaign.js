@@ -7,7 +7,8 @@ const campaign = {
   facebookEvent: '',
 };
 
-const openHouseActive = campaign.showOpenHouse && Date.now() < Date.parse(campaign.openHouseEnds);
+const openHouseEnded = Date.now() >= Date.parse(campaign.openHouseEnds);
+const openHouseActive = campaign.showOpenHouse && !openHouseEnded;
 for (const promotion of document.querySelectorAll('[data-open-house-promotion]')) {
   promotion.hidden = !openHouseActive;
 }
@@ -15,7 +16,10 @@ for (const action of document.querySelectorAll('[data-open-house-action]')) {
   action.hidden = !openHouseActive;
 }
 for (const notice of document.querySelectorAll('[data-open-house-ended]')) {
-  notice.hidden = openHouseActive;
+  if (openHouseEnded) {
+    notice.textContent = "The open house has ended. You can still contact us about availability or request a private tour.";
+    notice.hidden = false;
+  }
 }
 
 for (const availability of document.querySelectorAll('[data-rental-availability]')) {
