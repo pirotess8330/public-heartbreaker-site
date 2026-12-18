@@ -50,8 +50,9 @@
       <legend>Your numbers</legend>
       <label for="monthly-revenue">Monthly tattoo revenue <output id="revenue-value" for="monthly-revenue">$6,000</output></label>
       <input type="range" id="monthly-revenue" min="0" max="30000" step="100" value="6000">
-      <label for="commission-rate">Current commission <output id="commission-value" for="commission-rate">35%</output></label>
-      <input type="range" id="commission-rate" min="0" max="100" step="1" value="35">
+      <label for="commission-rate">Your commission rate <output id="commission-value" for="commission-rate">35%</output></label>
+      <input type="range" id="commission-rate" min="0" max="100" step="1" value="35" aria-describedby="commission-hint">
+      <p class="rental-note" id="commission-hint">Slide from 0% to 100% to match your current split. The example starts at 35%.</p>
       <label for="studio-rent">Heartbreaker studio</label>
       <select id="studio-rent">
         <option value="500">Shared studio · $500/month</option>
