@@ -1,9 +1,4 @@
 User-agent: *
-Allow: /hiring
-Allow: /events/studio-open-house
-Allow: /media/hiring-
-Allow: /_astro/
-Allow: /desktop-layout.css
-Allow: /sitemap.xml
-Allow: /google449bb43cb65fef96.html$
-Disallow: /
+Disallow:
+
+Sitemap: https://www.heartbreakerspokane.com/sitemap.xml
