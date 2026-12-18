@@ -2,7 +2,6 @@ const calculator = document.querySelector('#rental-calculator');
 const control = (id) => calculator.querySelector('#' + id);
 const revenue = control('monthly-revenue');
 const commission = control('commission-rate');
-const studio = control('studio-rent');
 const money = new Intl.NumberFormat('en-US', {
   style: 'currency', currency: 'USD', maximumFractionDigits: 0,
 });
@@ -11,7 +10,7 @@ const format = (amount) => money.format(amount);
 function update() {
   const monthlyRevenue = Number(revenue.value);
   const commissionRate = Number(commission.value);
-  const monthlyRent = Number(studio.value);
+  const monthlyRent = Number(calculator.querySelector('input[name="studio-rent"]:checked').value);
   const annualCommission = monthlyRevenue * commissionRate * 12 / 100;
   const annualRent = monthlyRent * 12;
   const difference = annualCommission - annualRent;

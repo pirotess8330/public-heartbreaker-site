@@ -20,21 +20,35 @@
 .rental-price strong { font: 800 clamp(2.6rem, 5vw, 4.5rem)/1 var(--display); }
 .rental-controls label { display: block; font-weight: 700; }
 .rental-controls label output { float: right; color: var(--aqua); }
-.rental-controls input, .rental-controls select {
+.rental-controls input[type="range"] {
   display: block;
   width: 100%;
   min-height: 44px;
   margin: .25rem 0 1rem;
   accent-color: var(--pink);
 }
-.rental-controls select {
-  margin-bottom: 0;
-  padding: .5rem;
-  font: inherit;
-  color: var(--ink);
-  background: var(--black);
-  border: 1px solid var(--muted);
-  border-radius: .3rem;
+.rental-studios {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.rental-studios legend { font-weight: 700; margin-bottom: .4rem; }
+.rental-studios label {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  padding: .35rem 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+.rental-studios input {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--pink);
 }
 .rental-results { border-top: 3px solid var(--pink); }
 .rental-total { color: var(--aqua); font: 800 clamp(3rem, 8vw, 6rem)/1 var(--display); }
