@@ -21,7 +21,122 @@
     font-size: clamp(3rem, 6.25vw, 7rem);
   }
 }
-</style><link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" href="../favicon.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180" type="image/png"><link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png"><link rel="stylesheet" href="rentals.css?v=studio-choices"><script src="calculator.js?v=studio-choices" defer></script></head><body><a class="skip" href="#content">Skip to content</a><div class="utility"><span>Walk-ins welcome</span><a href="https://www.google.com/maps/place/Heartbreaker+Tattoo/@47.6711393,-117.4213334,17z">Spokane, WA</a><a href="tel:+15099907234">(509) 990-7234</a></div><header class="site-header"><a href="../" aria-label="Heartbreaker Tattoo home" class="logo"><picture><img src="../media/bf32c6a91fa4bf-900.webp" srcset="../media/bf32c6a91fa4bf-256.webp 256w, ../media/bf32c6a91fa4bf-512.webp 512w, ../media/bf32c6a91fa4bf-900.webp 900w" sizes="176px" width="900" height="310" alt="Heartbreaker Tattoo" loading="eager" decoding="async" fetchpriority="high"></picture></a><nav aria-label="Main navigation" class="main-nav"><a href="../">Home</a><details name="desktop-menu"><summary>Services</summary><ul><li><a href="../ink-therapy/">Custom tattoos</a></li><li><a href="../piercings/">Piercings</a></li><li><a href="../tattoo-cover-ups/">Cover-ups</a></li><li><a href="../tapout-tattoos/">Tap Out sessions</a></li><li><a href="../tattoo-artists/">Artists</a></li><li><a href="../tattoo-parties/">Parties</a></li></ul></details><details name="desktop-menu"><summary>Community</summary><ul><li><a href="../community/">Our community</a></li><li><a href="../events/">Events</a></li><li><a href="../mmiw-awareness/">MMIW awareness</a></li><li><a href="../giveaways/">Giveaways</a></li></ul></details><details name="desktop-menu"><summary>About</summary><ul><li><a href="../aboutus/">About us</a></li><li><a href="../blog/">Tattoo journal</a></li><li><a href="../faq/">Tattoo &amp; piercing FAQ</a></li><li><a href="./" aria-current="page">Hiring</a></li></ul></details></nav><div class="header-actions"><a class="button primary booking" href="https://venue.ink/@heartbreakerspokane">Book now</a><details class="mobile-menu"><summary aria-label="Menu"><span aria-hidden="true" class="mobile-menu-icon"></span></summary><nav aria-label="Mobile navigation"><a href="../">Home</a><details class="mobile-submenu" name="mobile-submenus"><summary>Services</summary><ul><li><a href="../ink-therapy/">Custom tattoos</a></li><li><a href="../piercings/">Piercings</a></li><li><a href="../tattoo-cover-ups/">Cover-ups</a></li><li><a href="../tapout-tattoos/">Tap Out sessions</a></li><li><a href="../tattoo-artists/">Artists</a></li><li><a href="../tattoo-parties/">Parties</a></li></ul></details><details class="mobile-submenu" name="mobile-submenus"><summary>Community</summary><ul><li><a href="../community/">Our community</a></li><li><a href="../events/">Events</a></li><li><a href="../mmiw-awareness/">MMIW awareness</a></li><li><a href="../giveaways/">Giveaways</a></li></ul></details><details class="mobile-submenu" name="mobile-submenus"><summary class="has-current-page">About</summary><ul><li><a href="../aboutus/">About us</a></li><li><a href="../blog/">Tattoo journal</a></li><li><a href="../faq/">Tattoo &amp; piercing FAQ</a></li><li><a href="./" aria-current="page">Hiring</a></li></ul></details></nav></details></div></header><main id="content">
+</style><link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" href="../favicon.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180" type="image/png"><link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png"><style>
+.rental-section {
+  width: min(var(--width), calc(100% - 2.5rem));
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  border-bottom: 1px solid var(--line);
+}
+.rental-section > h2 {
+  color: var(--aqua);
+  text-transform: uppercase;
+  letter-spacing: -.015em;
+  margin-bottom: .32em;
+}
+.rental-section > p { max-width: 65ch; color: var(--muted); }
+.rental-section > p + :is(.rental-grid, .rental-calculator) { margin-top: 1.5rem; }
+.rental-accent { display: block; color: var(--pink); }
+.rental-grid, .rental-calculator { display: grid; gap: 1rem; }
+.rental-card, .rental-controls, .rental-results {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: linear-gradient(145deg, #281a29, var(--panel) 75%);
+}
+.rental-card { border-top: 2px solid var(--pink); }
+.rental-card h3 { margin-bottom: .4rem; }
+.rental-card > p:last-child { color: var(--muted); }
+.rental-controls > legend {
+  color: var(--pink);
+  font: 800 1.5rem/1 var(--display);
+  padding-inline: .35rem;
+  text-transform: uppercase;
+}
+.rental-slider-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .65rem;
+}
+.rental-slider-label output { flex: none; color: var(--aqua); }
+.rental-price { color: var(--aqua); margin: 0; }
+.rental-price strong { font: 800 clamp(2.6rem, 5vw, 4.5rem)/1 var(--display); }
+.rental-controls label { font-weight: 700; }
+.rental-controls input[type="range"] {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: .25rem 0 1rem;
+  accent-color: var(--pink);
+}
+.rental-studios {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.rental-studios legend { font-weight: 700; margin-bottom: .4rem; }
+.rental-studios label {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  padding: .55rem .7rem;
+  margin: .4rem 0 0;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--black);
+  font-weight: 400;
+  cursor: pointer;
+}
+.rental-studios label:has(input:checked) {
+  border-color: var(--aqua);
+  background: #17272a;
+}
+.rental-studios input {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--pink);
+}
+.rental-results { border-top: 3px solid var(--pink); }
+.rental-total { color: var(--aqua); font: 800 clamp(3rem, 8vw, 6rem)/1 var(--display); }
+.rental-total-label { display: block; margin: .45rem 0 1rem; font-weight: 700; }
+.rental-results dl { margin: 0 0 1rem; }
+.rental-results dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .75rem;
+  padding-block: .5rem;
+  border-top: 1px solid var(--line);
+}
+.rental-results dd { margin: 0; font-weight: 700; text-align: right; }
+.rental-note { color: var(--muted); font-size: .95rem; }
+.rental-results > :last-child, .rental-card > :last-child { margin-bottom: 0; }
+.rental-faq details {
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--panel);
+  margin-top: .65rem;
+  padding: .85rem 1rem;
+}
+.rental-faq details[open] summary { color: var(--aqua); }
+.rental-faq summary { font-weight: 700; }
+.rental-faq details p { margin: .55rem 0 0; max-width: 65ch; }
+.rental-section figure { margin: 0; }
+.rental-section figcaption { margin-top: .4rem; color: var(--muted); }
+.rental-section .hiring-story { border: 0; padding: 0; }
+.rental-calculator [hidden] { display: none; }
+@media (min-width: 761px) {
+  .rental-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rental-calculator { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style><script src="calculator.js?v=studio-choices" defer></script></head><body><a class="skip" href="#content">Skip to content</a><div class="utility"><span>Walk-ins welcome</span><a href="https://www.google.com/maps/place/Heartbreaker+Tattoo/@47.6711393,-117.4213334,17z">Spokane, WA</a><a href="tel:+15099907234">(509) 990-7234</a></div><header class="site-header"><a href="../" aria-label="Heartbreaker Tattoo home" class="logo"><picture><img src="../media/bf32c6a91fa4bf-900.webp" srcset="../media/bf32c6a91fa4bf-256.webp 256w, ../media/bf32c6a91fa4bf-512.webp 512w, ../media/bf32c6a91fa4bf-900.webp 900w" sizes="176px" width="900" height="310" alt="Heartbreaker Tattoo" loading="eager" decoding="async" fetchpriority="high"></picture></a><nav aria-label="Main navigation" class="main-nav"><a href="../">Home</a><details name="desktop-menu"><summary>Services</summary><ul><li><a href="../ink-therapy/">Custom tattoos</a></li><li><a href="../piercings/">Piercings</a></li><li><a href="../tattoo-cover-ups/">Cover-ups</a></li><li><a href="../tapout-tattoos/">Tap Out sessions</a></li><li><a href="../tattoo-artists/">Artists</a></li><li><a href="../tattoo-parties/">Parties</a></li></ul></details><details name="desktop-menu"><summary>Community</summary><ul><li><a href="../community/">Our community</a></li><li><a href="../events/">Events</a></li><li><a href="../mmiw-awareness/">MMIW awareness</a></li><li><a href="../giveaways/">Giveaways</a></li></ul></details><details name="desktop-menu"><summary>About</summary><ul><li><a href="../aboutus/">About us</a></li><li><a href="../blog/">Tattoo journal</a></li><li><a href="../faq/">Tattoo &amp; piercing FAQ</a></li><li><a href="./" aria-current="page">Hiring</a></li></ul></details></nav><div class="header-actions"><a class="button primary booking" href="https://venue.ink/@heartbreakerspokane">Book now</a><details class="mobile-menu"><summary aria-label="Menu"><span aria-hidden="true" class="mobile-menu-icon"></span></summary><nav aria-label="Mobile navigation"><a href="../">Home</a><details class="mobile-submenu" name="mobile-submenus"><summary>Services</summary><ul><li><a href="../ink-therapy/">Custom tattoos</a></li><li><a href="../piercings/">Piercings</a></li><li><a href="../tattoo-cover-ups/">Cover-ups</a></li><li><a href="../tapout-tattoos/">Tap Out sessions</a></li><li><a href="../tattoo-artists/">Artists</a></li><li><a href="../tattoo-parties/">Parties</a></li></ul></details><details class="mobile-submenu" name="mobile-submenus"><summary>Community</summary><ul><li><a href="../community/">Our community</a></li><li><a href="../events/">Events</a></li><li><a href="../mmiw-awareness/">MMIW awareness</a></li><li><a href="../giveaways/">Giveaways</a></li></ul></details><details class="mobile-submenu" name="mobile-submenus"><summary class="has-current-page">About</summary><ul><li><a href="../aboutus/">About us</a></li><li><a href="../blog/">Tattoo journal</a></li><li><a href="../faq/">Tattoo &amp; piercing FAQ</a></li><li><a href="./" aria-current="page">Hiring</a></li></ul></details></nav></details></div></header><main id="content">
 <section class="hero hero-with-photo hiring-hero" aria-labelledby="rental-title">
   <div class="hero-copy">
     <p class="eyebrow">Tattoo booth rentals in Spokane, WA</p>
@@ -48,9 +163,9 @@
   <div class="rental-calculator" id="rental-calculator">
     <fieldset class="rental-controls" id="rental-controls" hidden>
       <legend>Your numbers</legend>
-      <label for="monthly-revenue">Monthly tattoo revenue <output id="revenue-value" for="monthly-revenue">$6,000</output></label>
+      <label class="rental-slider-label" for="monthly-revenue">Monthly tattoo revenue <output id="revenue-value" for="monthly-revenue">$6,000</output></label>
       <input type="range" id="monthly-revenue" min="0" max="30000" step="100" value="6000">
-      <label for="commission-rate">Your commission rate <output id="commission-value" for="commission-rate">35%</output></label>
+      <label class="rental-slider-label" for="commission-rate">Your commission rate <output id="commission-value" for="commission-rate">35%</output></label>
       <input type="range" id="commission-rate" min="0" max="100" step="1" value="35" aria-describedby="commission-hint">
       <p class="rental-note" id="commission-hint">Slide from 0% to 100% to match your current split. The example starts at 35%.</p>
       <fieldset class="rental-studios">
