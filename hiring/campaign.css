@@ -41,3 +41,21 @@
   .workspace-form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .workspace-form-wide { grid-column: 1 / -1; }
 }
+
+.open-house-hero #event-title {
+  font-size: clamp(2rem, 10.5vw, 4.7rem);
+  overflow-wrap: normal;
+}
+.open-house-name { display: block; white-space: nowrap; }
+.workspace-faq-answer {
+  margin-top: .75rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--panel);
+}
+.workspace-faq-answer h3 { color: var(--ink); line-height: 1.1; margin-bottom: .45rem; }
+.workspace-faq-answer p { margin-bottom: 0; max-width: 65ch; }
+@media (min-width: 761px) {
+  .open-house-hero #event-title { font-size: clamp(2rem, 5.4vw, 6.25rem); }
+}
