@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /hiring
+Allow: /events/studio-open-house
 Allow: /media/hiring-
 Allow: /_astro/
 Allow: /desktop-layout.css

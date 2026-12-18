@@ -11,9 +11,9 @@ function update() {
   const monthlyRevenue = Number(revenue.value);
   const commissionRate = Number(commission.value);
   const monthlyRent = Number(calculator.querySelector('input[name="studio-rent"]:checked').value);
-  const annualCommission = monthlyRevenue * commissionRate * 12 / 100;
-  const annualRent = monthlyRent * 12;
-  const difference = annualCommission - annualRent;
+  const monthlyCommission = monthlyRevenue * commissionRate / 100;
+  const monthlyDifference = monthlyCommission - monthlyRent;
+  const difference = monthlyDifference * 12;
 
   control('revenue-value').value = format(monthlyRevenue);
   control('commission-value').value = commissionRate + '%';
@@ -25,8 +25,12 @@ function update() {
     : difference < 0
       ? 'more per year with flat rent'
       : 'annual cost difference';
-  control('annual-commission').textContent = format(annualCommission);
-  control('annual-rent').textContent = format(annualRent);
+  control('monthly-commission').textContent = format(monthlyCommission);
+  control('monthly-rent').textContent = format(monthlyRent);
+  control('monthly-difference').textContent = format(Math.abs(monthlyDifference));
+  control('monthly-difference-label').textContent = monthlyDifference > 0
+    ? 'Potential monthly savings'
+    : monthlyDifference < 0 ? 'Extra monthly cost' : 'Monthly cost difference';
   control('break-even').textContent = commissionRate
     ? 'Break-even revenue is about ' + format(monthlyRent * 100 / commissionRate) + ' per month.'
     : 'At 0% commission, flat rent adds a fixed cost.';

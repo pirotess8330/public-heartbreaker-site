@@ -1,0 +1,43 @@
+[data-open-house-promotion][hidden], [data-open-house-action][hidden],
+[data-open-house-ended][hidden], [data-facebook-event][hidden], .workspace-form [hidden] {
+  display: none;
+}
+.workspace-promo {
+  width: min(var(--width), calc(100% - 2.5rem));
+  margin: 2rem auto;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--pink);
+  border-radius: .65rem;
+  background: linear-gradient(145deg, #28172a, var(--panel) 75%);
+}
+.workspace-promo h2 { color: var(--aqua); text-transform: uppercase; margin-bottom: .3em; }
+.workspace-promo p { max-width: 65ch; }
+.workspace-promo img { border-radius: .45rem; width: 100%; }
+.workspace-promo-grid, .workspace-form-grid { display: grid; gap: 1rem; }
+.workspace-promo-grid { align-items: center; }
+.workspace-industries { columns: 2 16rem; padding-inline-start: 1.25rem; }
+.workspace-industries li { break-inside: avoid; padding-bottom: .5rem; }
+.workspace-form { max-width: 52rem; }
+.workspace-form label { display: grid; gap: .25rem; font-weight: 700; }
+.workspace-form :is(input, textarea, select) {
+  width: 100%;
+  min-height: 44px;
+  padding: .55rem .7rem;
+  color: var(--ink);
+  background: var(--black);
+  border: 1px solid var(--muted);
+  border-radius: .35rem;
+  font: inherit;
+}
+.workspace-form textarea { resize: vertical; }
+.workspace-form .actions { margin-top: 1rem; }
+.workspace-availability { color: var(--aqua); font-weight: 700; }
+.workspace-event-photo img { max-height: none; width: min(100%, 30rem); }
+.workspace-event-photo { padding-inline: clamp(1rem, 4vw, 3rem); }
+.workspace-form #inquiry-status:empty { display: none; }
+@media (min-width: 761px) {
+  .workspace-promo-grid { grid-template-columns: 1.1fr 1fr; }
+  .workspace-form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .workspace-form-wide { grid-column: 1 / -1; }
+}

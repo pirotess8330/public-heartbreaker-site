@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Heartbreaker Tattoo//Studio Open House//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270116-studio-open-house@heartbreakerspokane.com
+DTSTAMP:20261218T000000Z
+DTSTART:20270116T200000Z
+DTEND:20270117T000000Z
+SUMMARY:Heartbreaker Studio Open House
+LOCATION:Heartbreaker Tattoo\, 601 W Maxwell Ave\, Suite 2\, Spokane\, WA 9
+ 9201
+DESCRIPTION:Free open house for independent professionals.
+URL:https://www.heartbreakerspokane.com/events/studio-open-house/
+END:VEVENT
+END:VCALENDAR
