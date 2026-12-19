@@ -14,4 +14,4 @@ Future rental rate adjustments are governed by each renter’s individual rental
 
 Renters can bring their own equipment or inquire about an optional package. Potential items include folding treatment or massage beds, metal storage cabinets, large rolling tool and storage cabinets, adjustable workstation lighting, chairs and rolling stools, adjustable armrests, and rolling workstation trays.
 
-Confirm availability, pricing, and any introductory incentives individually. Base rent and optional packages are separate. Equipment fees and package terms are pending agreement development.
+Individual equipment rentals start at $10/month. The complete equipment package is $150/month. Equipment rentals are separate from base rent and subject to availability and compatibility with the renter’s professional needs. Confirm item-specific pricing and any introductory incentives individually.
