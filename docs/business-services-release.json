@@ -1,0 +1,23 @@
+{
+  "product": "Heartbreaker Business Manager",
+  "version": "0.1.1",
+  "sourceRevision": "3fc982b78f534e1e6f8fba30186069816a3c72fa",
+  "release": "56081a46c7330bce",
+  "files": {
+    "NOTICE.txt": "7e9b44648cd430656f71995c60094e4a59b1732e1919cb514f1e3282fe727fd9",
+    "_astro/barlow-condensed-latin-700-italic.B90Hg2GM.woff": "9a2aa1261004d9488f69297c02ceeff66ef61c4b403906d70d94571579ab64dc",
+    "_astro/barlow-condensed-latin-700-italic.DjyOzRJ7.woff2": "3e91132781a58039c31d419b741d75de86107897428f95680323ff5ce279fee6",
+    "_astro/barlow-condensed-latin-700-normal.Dmwat-ge.woff": "bd414ee6698edb13ec58b3084b68c1804eeb55acb6b65f628822320dcd1e5431",
+    "_astro/barlow-condensed-latin-700-normal.v1xN8_Wq.woff2": "3787a5a419171630e6890cfa47c4da067474d005cd0ff8dc11ec090fdc3ee2b8",
+    "_astro/dm-sans-latin-ext-wght-normal.BOFOeGcA.woff2": "a5d38fe99f930275684999b462c7123faa063d9e44e73b4b241723d884aa0f49",
+    "_astro/dm-sans-latin-wght-normal.Xz1IZZA0.woff2": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+    "_astro/index.astro_astro_type_script_index_0_lang.CRlj-_mA.js": "acca269defc3a46efea76f763ddd250783f27950f69f8d644624e41b96176fcb",
+    "_astro/pricing.x0efBE_l.css": "a0d04e242bb697c8b1203a4441fccc19f9ff2cc09ce51216e1a34111cbd9420f",
+    "build/index.html": "08d5deb48b4c27323522418fe5defd4d43aee6c438e3c33f8639d2787edc5b03",
+    "data/catalog.json": "6e666652141a4265b85626e468b38e0fa81bbffea11c3689a4e0e0693281d826",
+    "favicon-32.png": "5e8e6f332c264ee525ba2be97775101136e5e398de046d9b2126bcc911aa47bc",
+    "heartbreaker.webp": "df189041e6038491817810778e9f0b9ccec7e18dc15da3497b116daf55db13c7",
+    "index.html": "2570f9cefd4224c7606e1deaae7e94c78f45d7b669e95ba1b5eaea5cff4d88a2",
+    "studio.webp": "944e493e30c4817a816cbaf29fc9e5247356d169f0d8a51edc7241ffd14d8cff"
+  }
+}
