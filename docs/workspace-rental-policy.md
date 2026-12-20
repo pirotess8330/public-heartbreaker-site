@@ -1,17 +1,9 @@
-# Heartbreaker Tattoo workspace rental policies
+# Heartbreaker workspace rental policy references
 
-## Introductory rent
+Business Manager's staged `business-services/data/catalog.json` is authoritative for published business-service pricing. Generated recruitment summaries, form options and the base-rent calculator use that same release through `scripts/sync-business-services.mjs`; this document has no independently maintained price table.
 
-| Rental option | Current introductory monthly rate |
-| --- | ---: |
-| Shared workspace | $500 |
-| Private studio | $700 |
-| Large private studio | $850 |
+Renters can bring their own equipment or inquire about optional furnishings. Equipment is separate from base rent, subject to availability and compatibility. The staged catalog defines item/package prices, the standard equipment cap and quantity eligibility. Do not advertise unsupported incentives.
 
-Future rental rate adjustments are governed by each renter’s individual rental agreement. The introductory period, future rates, and any increase schedule are pending contract development. The published rates are flat monthly base rent with zero commission and free parking. The calculator uses these three base rates and defaults to the $700 private studio.
+Ordinary independent business uses the catalog's ordinary commission policy. Separate voluntary Heartbreaker-produced commercial events have their own terms and must not supply the rental calculator's commission assumptions. Future rent adjustments remain governed by each renter's individual agreement. Free parking and introductory agreement qualifications are preserved.
 
-## Optional furnishings and equipment
-
-Renters can bring their own equipment or inquire about an optional package. Potential items include folding treatment or massage beds, metal storage cabinets, large rolling tool and storage cabinets, adjustable workstation lighting, chairs and rolling stools, adjustable armrests, and rolling workstation trays.
-
-Individual equipment rentals start at $10/month. The complete equipment package is $150/month. Equipment rentals are separate from base rent and subject to availability and compatibility with the renter’s professional needs. Confirm item-specific pricing and any introductory incentives individually.
+See BUSINESS_SERVICES_INTEGRATION.md for provenance, update/retention checks and the owner-review publication gate. Application and private-tour contact flows remain website responsibilities; email drafts require the visitor to send them.
