@@ -12,6 +12,9 @@ const openHouseActive = campaign.showOpenHouse && !openHouseEnded;
 for (const promotion of document.querySelectorAll('[data-open-house-promotion]')) {
   promotion.hidden = !openHouseActive;
 }
+for (const fallback of document.querySelectorAll('[data-open-house-fallback]')) {
+  fallback.hidden = openHouseActive;
+}
 for (const action of document.querySelectorAll('[data-open-house-action]')) {
   action.hidden = !openHouseActive;
 }
